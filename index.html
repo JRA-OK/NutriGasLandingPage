@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NutriGas · Biodigestor comunitario</title>
+<meta name="claude:search" content="Landing page de NutriGas, un proyecto universitario de biodigestor comunitario de la FACET. Muestra una ilustración animada del biodigestor armado con un tanque IBC de 1000 litros, métricas de producción con contadores y barras animadas, un carrusel de publicaciones de Instagram y Facebook y un contacto directo por WhatsApp. Diseño en azul marino con acentos lima, celeste y amarillo, con un tanque IBC animado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--deep:#061a33;--deep2:#0b2747;--lime:#cbea3b;--sun:#f4d44d;--sky:#8bc8f5;--on:#f2f7fd;--mut:#b3c6dc;--bg:light-dark(#f4f8fc,#04101f);--ink:light-dark(#061a33,#e8f0f9);--soft:light-dark(#4f6178,#a6b8cd);--card:light-dark(#fff,#0b2140);--line:light-dark(#d9e4f0,#1d3a5e);--wa:#25d366}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:800;line-height:1.05;margin:0 0 .4em}
+h2{font-size:clamp(30px,4.5vw,46px)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wa{background:var(--wa);color:#06341a}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:var(--deep);color:var(--on);border-bottom:1px solid #ffffff14}
+header .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 24px "Playfair Display",Georgia,serif;letter-spacing:.5px}
+.brand img{height:40px}
+.brand b{color:var(--sun)}
+nav{display:flex;gap:22px;margin-left:auto}
+nav a{text-decoration:none;color:var(--mut);font-weight:500}
+nav a:hover{color:var(--on)}
+header .btn{min-height:42px;padding:0 16px}
+@media(max-width:820px){nav{display:none}header .btn{margin-left:auto}}
+@media(max-width:420px){header .btn span{display:none}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="icono.png" alt=""><span>NUTRI<b>GAS</b></span></a>
+    <nav><a href="#metricas">Producción</a><a href="#redes">Redes</a><a href="#contacto">Contacto</a></nav>
+    <a class="btn wa js-wa" href="#contacto"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp</span></a>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--deep);color:var(--on);padding:56px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,58px)}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p{color:var(--mut);font-size:18px;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.ghost{background:transparent;color:var(--on);border:2px solid #ffffff40}
+.tag{display:inline-block;background:#ffffff12;color:var(--sun);padding:6px 14px;border-radius:999px;font-size:14px;font-weight:600;margin-bottom:18px}
+.dig{width:100%;height:auto;display:block}
+.dig text{font:600 15px Poppins,sans-serif;fill:#eaf1ea}
+.bub{animation:rise 3.2s linear infinite;opacity:0}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-125px);opacity:0}}
+.wave{animation:wave 3s linear infinite}
+@keyframes wave{to{transform:translateX(-80px)}}
+.flame{transform-origin:540px 156px;animation:flick .5s ease-in-out infinite alternate}
+@keyframes flick{to{transform:scaleY(1.18) scaleX(.92)}}
+.flow{stroke-dasharray:6 10;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-32}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero{padding-top:36px}}
+</style>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="tag">Proyecto FACET · UNT</span>
+      <h1>Los residuos de la comunidad, convertidos en <em>gas para cocinar</em> y abono para la huerta</h1>
+      <p>NutriGas es un biodigestor comunitario: los vecinos traen sus restos orgánicos, las bacterias hacen el trabajo y a cambio obtenemos biogás y biol, un fertilizante líquido.</p>
+      <div class="cta">
+        <a class="btn wa js-wa" href="#contacto">Escribinos por WhatsApp</a>
+        <a class="btn ghost" href="#metricas">Ver la producción</a>
+      </div>
+    </div>
+    <svg class="dig" viewBox="0 0 640 430" role="img" aria-label="Biodigestor hecho con un tanque IBC de 1000 litros: entran residuos orgánicos por arriba, sale biogás hacia la cocina y biol por la válvula inferior hacia la huerta">
+      <defs><clipPath id="tq"><rect x="200" y="112" width="220" height="226" rx="14"/></clipPath></defs>
+      <rect x="20" y="372" width="600" height="3" rx="1.5" fill="#1d3a5e"/>
+      <!-- pallet -->
+      <rect x="186" y="344" width="248" height="12" fill="#8a96a6"/>
+      <rect x="186" y="364" width="248" height="8" fill="#8a96a6"/>
+      <g fill="#8a96a6"><rect x="194" y="356" width="24" height="8"/><rect x="298" y="356" width="24" height="8"/><rect x="402" y="356" width="24" height="8"/></g>
+      <!-- tanque IBC translúcido -->
+      <rect x="200" y="112" width="220" height="226" rx="14" fill="#e9f1f8"/>
+      <g clip-path="url(#tq)">
+        <rect x="200" y="112" width="220" height="64" fill="#8bc8f5" opacity=".45"/>
+        <rect x="200" y="182" width="220" height="160" fill="#6e5f2c"/>
+        <path class="wave" d="M190 184 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 v10 h-400z" fill="#8a7838"/>
+        <g fill="#cbea3b">
+          <circle class="bub" cx="230" cy="320" r="6" style="animation-delay:0s"/>
+          <circle class="bub" cx="268" cy="330" r="4" style="animation-delay:.7s"/>
+          <circle class="bub" cx="305" cy="315" r="7" style="animation-delay:1.4s"/>
+          <circle class="bub" cx="345" cy="328" r="5" style="animation-delay:.3s"/>
+          <circle class="bub" cx="388" cy="318" r="4" style="animation-delay:2.1s"/>
+          <circle class="bub" cx="250" cy="300" r="3" style="animation-delay:2.6s"/>
+          <circle class="bub" cx="365" cy="300" r="4" style="animation-delay:1.9s"/>
+        </g>
+      </g>
+      <!-- jaula metálica -->
+      <g stroke="#a7b3c2" stroke-width="5" fill="none">
+        <rect x="196" y="108" width="228" height="234" rx="8"/>
+        <path d="M242 108v234M288 108v234M332 108v234M378 108v234M196 166h228M196 224h228M196 284h228"/>
+      </g>
+      <rect x="292" y="96" width="36" height="14" rx="3" fill="#f2f7fd"/>
+      <text x="310" y="152" text-anchor="middle" style="fill:#061a33">Biogás</text>
+      <text x="310" y="262" text-anchor="middle" style="fill:#f4e8bd">Digestión sin oxígeno</text>
+      <!-- válvula inferior -->
+      <rect x="420" y="312" width="22" height="18" rx="3" fill="#f4d44d"/>
+      <!-- entrada de residuos -->
+      <path d="M240 108 L240 66" stroke="#a7b3c2" stroke-width="12"/>
+      <path d="M206 30 L274 30 L252 66 L228 66 Z" fill="#f4d44d"/>
+      <circle cx="224" cy="26" r="9" fill="#cbea3b"/><circle cx="242" cy="22" r="8" fill="#e0763a"/><circle cx="258" cy="27" r="7" fill="#8bc8f5"/>
+      <text x="120" y="44" text-anchor="middle">Residuos</text>
+      <path d="M160 40 L196 40" stroke="#f2f7fd" stroke-width="2"/>
+      <!-- gas a cocina -->
+      <path class="flow" d="M310 96 L310 70 L540 70 L540 160" fill="none" stroke="#8bc8f5" stroke-width="6"/>
+      <rect x="500" y="160" width="80" height="46" rx="6" fill="#d7e2ee"/>
+      <rect x="510" y="156" width="60" height="6" fill="#4f6178"/>
+      <path class="flame" d="M540 156 Q522 138 532 118 Q536 132 542 130 Q538 114 550 102 Q550 122 558 134 Q560 148 540 156 Z" fill="#8bc8f5"/>
+      <text x="540" y="232" text-anchor="middle">Cocina</text>
+      <!-- salida biol -->
+      <path class="flow" d="M442 321 L600 321 L600 296" fill="none" stroke="#cbea3b" stroke-width="6"/>
+      <g fill="#cbea3b"><path d="M566 290 q-14 -30 4 -46 q8 24 -4 46z"/><path d="M590 290 q2 -40 24 -50 q0 32 -24 50z"/><path d="M618 290 q-6 -28 14 -40 q6 24 -14 40z"/></g>
+      <text x="540" y="352" text-anchor="middle">Biol para la huerta</text>
+      <text x="310" y="400" text-anchor="middle" style="fill:#b3c6dc;font-size:14px">IBC de 1000 L sobre pallet</text>
+    </svg>
+  </div>
+</section>
+
+<style>
+.met{background:var(--deep2);color:var(--on);padding:72px 0}
+.met h2{max-width:20em}
+.met .lead{color:var(--mut);max-width:40em;margin:0 0 36px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:#ffffff1a;border-radius:16px;overflow:hidden}
+.kpi{background:var(--deep2);padding:26px 22px}
+.kpi .n{font:800 clamp(34px,4.6vw,52px)/1 "Playfair Display",Georgia,serif;color:var(--lime);font-variant-numeric:tabular-nums}
+.kpi .n small{font:600 16px Poppins,sans-serif;color:var(--on);margin-left:6px}
+.kpi p{margin:10px 0 0;color:var(--mut);font-size:15px}
+.kpi:nth-child(2) .n{color:var(--sun)}.kpi:nth-child(3) .n{color:var(--sky)}
+.chart{margin-top:44px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:40px;align-items:end}
+.chart h3{margin:0 0 18px;font-size:18px}
+.bars{display:flex;align-items:flex-end;gap:10px;height:240px;border-bottom:2px solid #ffffff30}
+.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.bar i{display:block;width:100%;height:0;background:var(--lime);border-radius:6px 6px 0 0;transition:height 1.1s cubic-bezier(.2,.8,.2,1)}
+.bar:last-child i{background:var(--sun)}
+.bar b{font-size:13px;color:var(--on);margin-bottom:6px;opacity:0;transition:opacity .4s .9s}
+.in .bar b{opacity:1}
+.mo{display:flex;gap:10px}.mo span{flex:1;text-align:center;font-size:13px;color:var(--mut);padding-top:8px}
+.eq{background:#ffffff10;border-radius:16px;padding:24px}
+.eq .n{font:800 46px/1 "Playfair Display",Georgia,serif;color:var(--sun)}
+.ring{width:100%;max-width:200px;display:block;margin:0 auto 14px}
+#lvl{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);transition:transform 1.8s cubic-bezier(.2,.8,.2,1)}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.chart{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.bars{gap:5px}.mo{gap:5px}.bar b{font-size:11px}}
+</style>
+<section class="met" id="metricas">
+  <div class="wrap">
+    <h2>Un solo IBC de 1000 litros ya produjo 102 m³ de biogás</h2>
+    <p class="lead">Cada mes entra más residuo y el tanque rinde más; en invierno el frío frena a las bacterias y la producción baja. Estos son los números acumulados desde que arrancó la carga en marzo de 2026.</p>
+    <div class="kpis" id="kpis"></div>
+    <div class="chart">
+      <div>
+        <h3>Biogás producido por mes (m³)</h3>
+        <div class="bars" id="bars"></div>
+        <div class="mo" id="mo"></div>
+      </div>
+      <div class="eq">
+        <svg class="ring" viewBox="0 0 120 136" aria-hidden="true">
+          <rect x="12" y="12" width="96" height="100" rx="6" fill="#e9f1f8" opacity=".18"/>
+          <rect id="lvl" x="12" y="12" width="96" height="100" rx="6" fill="#cbea3b"/>
+          <g stroke="#a7b3c2" stroke-width="3" fill="none"><rect x="10" y="10" width="100" height="104" rx="4"/><path d="M35 10v104M60 10v104M85 10v104M10 36h100M10 62h100M10 88h100"/></g>
+          <rect x="50" y="4" width="20" height="7" rx="2" fill="#f2f7fd"/>
+          <rect x="6" y="118" width="108" height="6" fill="#8a96a6"/><rect x="6" y="128" width="108" height="5" fill="#8a96a6"/>
+        </svg>
+        <div class="n"><span id="ringN">0</span>%</div>
+        <p style="color:var(--mut);margin:.4em 0 0">de la meta anual de 150 m³ de biogás. Lo producido equivale a unas <strong style="color:var(--on)" id="garr">0</strong> garrafas de 10 kg.</p>
+      </div>
+    </div>
+    <p class="note" style="color:var(--mut);margin-top:28px">Datos de muestra para la presentación.</p>
+  </div>
+</section>
+
+<style>
+.redes{padding:72px 0}
+.rhead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:26px}
+.rhead p{margin:0;color:var(--soft);max-width:36em}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;cursor:pointer}
+.arrows button:hover{border-color:var(--ink)}
+.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:thin}
+.post{flex:0 0 min(320px,82%);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.ph{display:flex;align-items:center;gap:10px;padding:12px 14px;font-size:14px}
+.ph img{width:34px;height:34px;border-radius:50%;background:var(--deep);padding:4px;object-fit:contain}
+.ph b{display:block}.ph span{color:var(--soft);font-size:13px}
+.ph .net{margin-left:auto;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;color:#fff}
+.ig{background:#c13584}.fb{background:#1877f2}
+.pic{aspect-ratio:1;display:grid;place-items:center;position:relative;overflow:hidden}
+.pic svg{width:58%;height:auto}
+.pic em{position:absolute;left:14px;bottom:14px;right:14px;font:800 22px/1.1 "Playfair Display",Georgia,serif;font-style:normal;color:#fff;text-shadow:0 2px 12px #0006}
+.cap{padding:14px;font-size:15px;flex:1}
+.cap p{margin:0 0 10px}
+.cap small{color:var(--soft);font-size:13px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.links a{border:2px solid var(--line);color:var(--ink)}
+</style>
+<section class="redes" id="redes">
+  <div class="wrap">
+    <div class="rhead">
+      <div><h2>Lo que contamos en redes</h2><p>Avances de obra, jornadas con vecinos y resultados del biol en la huerta, tal como los publicamos en Instagram y Facebook.</p></div>
+      <div class="arrows"><button id="prev" aria-label="Anterior">‹</button><button id="next" aria-label="Siguiente">›</button></div>
+    </div>
+    <div class="track" id="track" tabindex="0" aria-label="Publicaciones recientes"></div>
+    <p class="note">Publicaciones de muestra.</p>
+    <div class="links">
+      <a class="btn" id="igLink" href="#">Seguir en Instagram</a>
+      <a class="btn" id="fbLink" href="#">Ver en Facebook</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--deep);color:var(--on);padding:72px 0}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.contact p{color:var(--mut)}
+.num{font:800 30px "Playfair Display",Georgia,serif;color:var(--lime);margin:.2em 0}
+form{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:18px;padding:24px;display:grid;gap:14px}
+label{font-weight:600;font-size:14px;display:grid;gap:6px}
+select,input,textarea{font:16px Poppins,sans-serif;padding:12px 14px;border-radius:10px;border:1px solid #ffffff33;background:#041226;color:var(--on);width:100%}
+textarea{min-height:110px;resize:vertical}
+form .btn{justify-content:center}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="contact" id="contacto">
+  <div class="wrap">
+    <div>
+      <h2>¿Querés sumar tus residuos o visitar el biodigestor?</h2>
+      <p>Escribinos directo por WhatsApp. Coordinamos la entrega de orgánicos, visitas de escuelas y retiro de biol para tu huerta.</p>
+      <div class="num" id="waNum"></div>
+      <p class="note" style="color:var(--mut)">Número de muestra, a reemplazar por el del equipo.</p>
+    </div>
+    <form id="waForm">
+      <label>Tu nombre<input id="fName" autocomplete="name" placeholder="Ej.: Laura"></label>
+      <label>Motivo
+        <select id="fMot"><option>Quiero llevar residuos orgánicos</option><option>Quiero retirar biol</option><option>Visita de escuela o grupo</option><option>Otra consulta</option></select>
+      </label>
+      <label>Mensaje<textarea id="fMsg" placeholder="Contanos un poco más"></textarea></label>
+      <a class="btn wa" id="waSend" href="#">Abrir chat de WhatsApp</a>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:#fff;color:#1d2a24;padding:32px 0}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+footer img{height:84px}
+footer p{margin:0;font-size:14px;color:#55645c}
+</style>
+<footer>
+  <div class="wrap">
+    <img src="facet.png" alt="FACET, Facultad de Ciencias Exactas y Tecnología">
+    <p>NutriGas · Proyecto de biodigestor comunitario · 2026</p>
+  </div>
+</footer>
+
+<script>
+{
+  // Configuración: reemplazar por los datos reales del proyecto
+  const CFG = {
+    wa: '5493810000000',          // número con código de país, sin + ni espacios
+    waTxt: '+54 9 381 000-0000',
+    ig: 'https://www.instagram.com/',
+    fb: 'https://www.facebook.com/'
+  };
+
+  const kpis = [
+    {v:102, u:'m³', t:'de biogás producido'},
+    {v:2450, u:'kg', t:'de residuos orgánicos procesados'},
+    {v:2300, u:'L', t:'de biol entregado a huertas'},
+    {v:6, u:'', t:'familias que aportan residuos'}
+  ];
+  const meses = ['Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov'];
+  const prod = [4,8,10,11,10,12,14,16,17];
+
+  const posts = [
+    {n:'ig', d:'12 nov', t:'¡Primera llama!', c:'Después de tres semanas de carga, el biogás llegó a la hornalla. Así suena el trabajo de millones de bacterias.', l:248, g:['#061a33','#0b2747'], i:'flame'},
+    {n:'fb', d:'5 nov', t:'Jornada de carga', c:'Gracias a las familias del barrio que se acercaron con sus restos de cocina. Ya pasamos los 2.000 kg.', l:96, g:['#c9a92a','#f4d44d'], i:'bucket'},
+    {n:'ig', d:'28 oct', t:'Biol en acción', c:'Comparamos dos canteros de lechuga: el de la derecha se regó con biol. La diferencia se ve sola.', l:312, g:['#8fb21f','#cbea3b'], i:'leaf'},
+    {n:'ig', d:'15 oct', t:'¿Cómo funciona?', c:'Sin oxígeno, dentro del IBC las bacterias descomponen la materia orgánica y liberan metano. Te lo explicamos en 4 pasos.', l:187, g:['#3f8fcf','#8bc8f5'], i:'bubbles'},
+    {n:'fb', d:'2 oct', t:'Visita escolar', c:'Alumnos de 5.º grado conocieron el biodigestor y se llevaron biol para la huerta de la escuela.', l:74, g:['#0b2747','#3f8fcf'], i:'people'},
+    {n:'ig', d:'20 sep', t:'Midiendo el gas', c:'Instalamos el caudalímetro para registrar la producción diaria. Pronto, datos abiertos para todos.', l:143, g:['#061a33','#1d3a5e'], i:'gauge'}
+  ];
+
+  const icons = {
+    flame:'<path d="M50 92c-20 0-30-14-30-30 0-18 14-26 16-44 8 8 10 18 8 26 6-4 10-12 10-22 14 12 26 26 26 42 0 16-10 28-30 28z" fill="#8bc8f5"/><path d="M50 92c-9 0-14-6-14-14 0-9 8-13 10-22 8 7 18 13 18 22 0 8-5 14-14 14z" fill="#fff"/>',
+    bucket:'<path d="M22 40h56l-7 50H29z" fill="#fff"/><circle cx="36" cy="34" r="9" fill="#cbea3b"/><circle cx="54" cy="30" r="10" fill="#e0763a"/><circle cx="68" cy="36" r="8" fill="#5c8a2e"/>',
+    leaf:'<path d="M20 86C16 46 46 16 86 14c2 40-26 72-66 72z" fill="#fff"/><path d="M24 82 72 30" stroke="#5c8a2e" stroke-width="4"/>',
+    bubbles:'<circle cx="34" cy="64" r="16" fill="#fff"/><circle cx="64" cy="44" r="12" fill="#fff" opacity=".8"/><circle cx="72" cy="76" r="9" fill="#fff" opacity=".6"/><circle cx="44" cy="26" r="7" fill="#fff" opacity=".5"/>',
+    people:'<circle cx="34" cy="34" r="12" fill="#fff"/><circle cx="66" cy="34" r="12" fill="#cbea3b"/><path d="M12 86c0-18 10-30 22-30s22 12 22 30z" fill="#fff"/><path d="M44 86c0-18 10-30 22-30s22 12 22 30z" fill="#cbea3b"/>',
+    gauge:'<path d="M14 72a36 36 0 0 1 72 0" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M50 72 72 44" stroke="#f4d24c" stroke-width="6" stroke-linecap="round"/><circle cx="50" cy="72" r="7" fill="#fff"/>'
+  };
+
+  const fmt = n => Math.round(n).toLocaleString('es-AR');
+
+  // Métricas
+  const kEl = document.getElementById('kpis');
+  kEl.innerHTML = kpis.map((k,i)=>`<div class="kpi"><div class="n"><span data-v="${k.v}">0</span><small>${k.u}</small></div><p>${k.t}</p></div>`).join('');
+  const max = Math.max(...prod);
+  document.getElementById('bars').innerHTML = prod.map(v=>`<div class="bar"><b>${v}</b><i data-h="${v/max*92}"></i></div>`).join('');
+  document.getElementById('mo').innerHTML = meses.map(m=>`<span>${m}</span>`).join('');
+
+  const lvl = document.getElementById('lvl');
+  const total = prod.reduce((a,b)=>a+b,0), pct = Math.min(100, total/150*100);
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const count = (el, to, dur=1600) => {
+    if (reduce) { el.textContent = fmt(to); return; }
+    const t0 = performance.now();
+    const step = t => { const p = Math.min(1,(t-t0)/dur), e = 1-(1-p)**3; el.textContent = fmt(to*e); if (p<1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
+
+  const met = document.getElementById('metricas');
+  let done = false;
+  const play = () => {
+    if (done) return; done = true;
+    met.classList.add('in');
+    met.querySelectorAll('[data-v]').forEach(el=>count(el, +el.dataset.v));
+    met.querySelectorAll('.bar i').forEach((el,i)=>setTimeout(()=>el.style.height = el.dataset.h+'%', reduce?0:i*90));
+    lvl.style.transform = `scaleY(${pct/100})`;
+    count(document.getElementById('ringN'), pct);
+    count(document.getElementById('garr'), total*0.45/10);
+  };
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es=>{ if (es.some(e=>e.isIntersecting)) { play(); io.disconnect(); } }, {threshold:.25});
+    io.observe(met);
+  } else play();
+
+  // Carrusel de redes
+  const track = document.getElementById('track');
+  track.innerHTML = posts.map(p=>`<article class="post">
+    <div class="ph"><img src="icono.png" alt=""><div><b>nutrigas.facet</b><span>${p.d}</span></div><span class="net ${p.n}">${p.n==='ig'?'Instagram':'Facebook'}</span></div>
+    <div class="pic" style="background:linear-gradient(150deg,${p.g[0]},${p.g[1]})"><svg viewBox="0 0 100 100" aria-hidden="true">${icons[p.i]}</svg><em>${p.t}</em></div>
+    <div class="cap"><p>${p.c}</p><small>♥ ${p.l} me gusta</small></div>
+  </article>`).join('');
+  const go = dir => {
+    const cards = [...track.children], x = track.scrollLeft;
+    let idx = cards.findIndex(c => c.offsetLeft - track.offsetLeft >= x - 5);
+    if (idx < 0) idx = 0;
+    idx = Math.max(0, Math.min(cards.length-1, idx + dir));
+    track.scrollTo({left: cards[idx].offsetLeft - track.offsetLeft, behavior: reduce?'auto':'smooth'});
+  };
+  document.getElementById('prev').addEventListener('click',()=>go(-1));
+  document.getElementById('next').addEventListener('click',()=>go(1));
+  track.addEventListener('keydown',e=>{ if(e.key==='ArrowRight'){e.preventDefault();go(1)} if(e.key==='ArrowLeft'){e.preventDefault();go(-1)} });
+  let auto = reduce ? null : setInterval(()=>{
+    if (track.scrollLeft + track.clientWidth >= track.scrollWidth - 5) track.scrollTo({left:0,behavior:'smooth'}); else go(1);
+  }, 4500);
+  ['pointerdown','focusin','wheel'].forEach(ev=>track.addEventListener(ev,()=>{clearInterval(auto);auto=null},{passive:true}));
+
+  document.getElementById('igLink').href = CFG.ig;
+  document.getElementById('fbLink').href = CFG.fb;
+
+  // WhatsApp
+  document.getElementById('waNum').textContent = CFG.waTxt;
+  const waBase = 'https://wa.me/' + CFG.wa + '?text=';
+  const fName = document.getElementById('fName'), fMot = document.getElementById('fMot'), fMsg = document.getElementById('fMsg'), send = document.getElementById('waSend');
+  const build = () => {
+    const nom = fName.value.trim();
+    const txt = `Hola NutriGas! ${nom ? 'Soy ' + nom + '. ' : ''}${fMot.value}.${fMsg.value.trim() ? ' ' + fMsg.value.trim() : ''}`;
+    send.href = waBase + encodeURIComponent(txt);
+  };
+  [fName,fMot,fMsg].forEach(el=>el.addEventListener('input',build));
+  build();
+  document.querySelectorAll('.js-wa').forEach(a=>a.href = waBase + encodeURIComponent('Hola NutriGas! Quiero saber más sobre el biodigestor.'));
+  document.getElementById('waForm').addEventListener('submit',e=>e.preventDefault());
+}
+</script>
+</body>
+</html>
